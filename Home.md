@@ -1,5 +1,6 @@
 ### How to use : 
-* clone the repo on your local PC - it's just html/css img at the moment so nothing else needs to be set-up
+* clone the repo on your local PC - it's just html/css img at the moment so nothing else needs to be set-up :
+```git clone https://github.com/GadagoNPO/website.git```
 * git checkout -b dev-staging
 * git checkout -b _name-of-your-branch_ where name-of-your-branch is gad-xxx where xxx is a simple title or a feature code or issue number for example
 * do your changes
