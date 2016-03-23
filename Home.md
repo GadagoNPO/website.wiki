@@ -7,9 +7,9 @@
 * git commit your_changed_file -m "gad-xxx your clever comment"
 * git push origin gad-xxx
 * On github : create new pull-request with base : dev-staging, compare : gad-xxx and merge the pull-request
-* => automatically dev site is updated/deployed so you can check your changes there.
-* you can delete the remote branch gad-xxx
-* if it looks ok you can create a new pull-request with base : master, compare: dev-staging and wether you are confident and you merge the pr or you ask Jerome to review the pr. Once the pr is merged by yourself or Jerome the prod site is automatically deployed.
+* => automatically dev site is updated/deployed so you can confirm your changes there too.
+* you can delete the remote branch gad-xxx if no more changes
+* if it looks ok on staging you can create a new pull-request with base : master, compare: dev-staging and wether you are confident and you merge the pr or you ask Jerome to review the pr. Once the pr is merged by yourself or Jerome the prod site is automatically deployed.
 * on local you can : git checkout dev-staging
 * git pull origin dev-staging
 * git branch -d gad-xxx to delete the previous branch
