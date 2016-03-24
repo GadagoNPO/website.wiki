@@ -1,7 +1,9 @@
-### How to use : 
+### How to use from terminal : 
 * clone the repo on your local PC - it's just html/css img at the moment so nothing else needs to be set-up :
 ```git clone https://github.com/GadagoNPO/website.git```
+* cd website
 * ```git checkout -b dev-staging```
+* ```git pull origin dev-staging```
 * ```git checkout -b _name-of-your-branch```_ where name-of-your-branch is gad-xxx where xxx is a simple title or a feature code or issue number for example
 * do your changes
 * ```git add your_changed_file```
